@@ -10,10 +10,5 @@ guides as you work.
 - For documentation, follow the [documentation guidelines](./documentation.md).
 - Before committing, follow the [commit guidelines](./commits.md).
 
-Before changing code or build files, read the guides that apply to those files.
-
-- [Bash](./languages/bash.md)
-- [Docker](./languages/docker.md)
-- [Lean](./languages/lean.md)
-- [Python](./languages/python.md)
-- [Zig](./languages/zig.md)
+Before editing code or build files, read the applicable guides in the
+[languages directory](./languages/).
