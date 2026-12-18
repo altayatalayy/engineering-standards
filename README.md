@@ -1,9 +1,7 @@
 # Engineering standards
 
-Shared [coding guidelines](coding-guidelines.md) for engineers and coding
-agents.
+Shared guidelines for engineers and coding agents. Start with
+[AGENTS.md](AGENTS.md) to find the guides relevant to your task.
 
-Use the guidelines as defaults. Follow the project's documented requirements and
-toolchain
-when they differ. Pin a Git revision when distributing the file to other
-environments.
+Keep the directory together so the links resolve. Pin a Git revision when
+sharing these standards across environments.
