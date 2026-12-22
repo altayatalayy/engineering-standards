@@ -6,6 +6,8 @@ report failures clearly and verify the behavior you change.
 Read the [general guidelines](./general.md) before editing. Read the relevant
 guides as you work.
 
+- When investigating problems or evaluating alternatives, follow the
+  [decision-making guidelines](./decision-making.md).
 - For tests and CI, follow the [testing guidelines](./testing.md).
 - For documentation, follow the [documentation guidelines](./documentation.md).
 - Before committing, follow the [commit guidelines](./commits.md).
