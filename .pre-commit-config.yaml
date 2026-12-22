@@ -1,0 +1,10 @@
+---
+repos:
+  - repo: local
+    hooks:
+      - id: engineering-standards
+        name: Check engineering standards
+        language: system
+        entry: nix flake check --no-update-lock-file --print-build-logs
+        pass_filenames: false
+        always_run: true
