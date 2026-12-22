@@ -11,6 +11,7 @@ guides as you work.
 - For tests and CI, follow the [testing guidelines](./testing.md).
 - For documentation, follow the [documentation guidelines](./documentation.md).
 - Before committing, follow the [commit guidelines](./commits.md).
+  Omit AI co-author credits, agent session IDs and session links from commit messages.
 
 Before editing code or build files, read the applicable guides in the
 [languages directory](./languages/).
